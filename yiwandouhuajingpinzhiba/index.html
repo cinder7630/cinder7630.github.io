@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花精品_现磨手工豆花_精品豆花门店</title>
+<meta name="description" content="豆花精品专注现磨手工豆花，精选非转基因黄豆、当日浸泡现点现做，提供原味豆花、黑糖豆花与季节限定甜品，门店体验与礼盒同售。">
+<meta name="keywords" content="豆花精品,手工豆花,现磨豆花,精品豆花门店">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://www.douhuajingpin.example/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ccircle cx='32' cy='30' r='15' fill='%23f6f1e6'/%3E%3Cpath d='M17 40h30a15 15 0 0 1-30 0z' fill='%23e3b23c'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "豆花精品",
+  "description": "现磨手工豆花品牌，主营原味豆花、黑糖豆花与季节限定豆花甜品，提供门店体验与礼盒装。",
+  "url": "https://www.douhuajingpin.example/",
+  "logo": "https://www.douhuajingpin.example/logo.png",
+  "slogan": "现磨现点，只做一碗好豆花",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://www.douhuajingpin.example/about",
+    "https://www.douhuajingpin.example/stores"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆花精品",
+  "url": "https://www.douhuajingpin.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.douhuajingpin.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154d41;
+  --brand-light:#e6f2ee;
+  --accent:#e3b23c;
+  --accent-soft:#fbf1d8;
+  --ink:#20302c;
+  --muted:#5b6d67;
+  --line:#d8e3de;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,77,65,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--accent);color:#2a1f00;}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark);
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:var(--brand);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto;}
+.nav-list{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.nav-link{
+  display:block;padding:.55rem .8rem;border-radius:10px;
+  color:var(--ink);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-link:hover,.nav-link:focus{background:var(--brand-light);color:var(--brand-dark);}
+.nav-link.active{background:var(--brand);color:#fff;}
+.header-cta{
+  padding:.55rem 1.05rem;border-radius:999px;background:var(--accent);
+  color:#2a1f00;font-weight:700;font-size:.9rem;border:0;
+  transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(227,178,60,.45);}
+.menu-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;align-items:center;justify-content:center;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative;}
+.menu-toggle span::before,.menu-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.menu-toggle span::before{top:-6px;}
+.menu-toggle span::after{top:6px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  background:linear-gradient(160deg,#eef7f3 0%,#f7faf8 46%,#fdf6e6 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+  border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(227,178,60,.26),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;
+  position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:0 2px 8px rgba(21,77,65,.06);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+h1{
+  font-size:clamp(2rem,4.4vw,3.2rem);
+  line-height:1.18;margin:.9rem 0 .8rem;letter-spacing:-.01em;color:var(--brand-dark);
+}
+h1 em{font-style:normal;color:var(--brand);position:relative;}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;
+  background:rgba(227,178,60,.42);border-radius:4px;z-index:-1;
+}
+.hero-lead{font-size:1.05rem;color:var(--muted);max-width:36em;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,111,92,.32);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(21,77,65,.9);color:#fff;
+  padding:.5rem .95rem;border-radius:12px;font-size:.84rem;font-weight:600;letter-spacing:.02em;
+}
+
+/* Sections */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-tag{
+  font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.3;margin:0 0 .7rem;color:var(--brand-dark);}
+.section-head p{color:var(--muted);margin:0;}
+h3{font-size:1.12rem;margin:0 0 .45rem;color:var(--brand-dark);}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:100;}
+.skip-link:focus{left:0;}
+
+/* About */
+.about{background:#fff;border-block:1px solid var(--line);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.about-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease;}
+.about-figure:hover img{transform:scale(1.04);}
+.about p{color:var(--muted);margin:0 0 1rem;}
+.about-points{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem;}
+.about-points li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink);font-weight:600;font-size:.97rem;}
+.about-points li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;
+  font-size:.75rem;font-weight:800;margin-top:.18rem;
+}
+
+/* Filter + Menu cards */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.94rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.14);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd8d0;}
+.card-media{position:relative;overflow:hidden;background:var(--brand-light);}
+.card-media img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .55s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.tag-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.76rem;font-weight:700;padding:.24rem .65rem;border-radius:999px;
+  border:1px solid var(--line);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body p{color:var(--muted);font-size:.93rem;margin:0 0 .9rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;}
+.price{font-weight:800;color:var(--brand-dark);font-size:1.02rem;}
+.card-actions{display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .7rem;font-size:.8rem;font-weight:700;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a6400;}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+
+/* Process */
+.process{background:linear-gradient(180deg,#fff,#eef6f3);border-block:1px solid var(--line);}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--accent);display:block;line-height:1;margin-bottom:.6rem;
+}
+.step p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* Spotlights / news list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:border-color .25s,box-shadow .25s,transform .25s;
+}
+.news-item:hover{border-color:#bfd8d0;box-shadow:var(--shadow);transform:translateX(3px);}
+.news-item img{width:120px;height:86px;object-fit:cover;border-radius:10px;}
+.news-item h3{margin:0 0 .25rem;font-size:1.02rem;}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem;}
+.news-date{font-size:.82rem;color:var(--muted);white-space:nowrap;font-weight:600;}
+
+/* FAQ */
+.faq{background:#fff;border-block:1px solid var(--line);}
+.faq-list{display:grid;gap:.7rem;max-width:900px;}
+details{
+  border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand);background:#fdfefe;}
+summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:700;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{
+  content:"＋";font-size:1.05rem;color:var(--brand);flex:0 0 auto;transition:transform .25s;
+}
+details[open] summary::after{content:"－";}
+details p{margin:0;padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.94rem;}
+
+/* Visit / CTA */
+.visit{
+  background:linear-gradient(135deg,var(--brand-dark),#1d7d66);
+  color:#e9f4f0;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  margin-block:clamp(2rem,5vw,3rem);
+}
+.visit h2{color:#fff;}
+.visit p{color:#cfe6df;margin:0 0 1.2rem;}
+.visit-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.visit .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.visit .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.visit .btn-primary{background:var(--accent);color:#2a1f00;}
+.visit .btn-primary:hover{background:#efc356;color:#2a1f00;}
+.store-info{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:16px;padding:1.2rem 1.3rem;font-size:.94rem;
+}
+.store-info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;}
+.store-info dt{font-weight:700;color:#fff;}
+.store-info dd{margin:0;color:#cfe6df;}
+
+/* Footer */
+.site-footer{background:#12362e;color:#c8ddd6;padding:2.8rem 0 1.6rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9c4bb;}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-links a{color:#c8ddd6;font-size:.9rem;}
+.footer-links a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#93b0a7;
+}
+
+/* Toast + Modal + Top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(16,36,31,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:180;
+}
+.modal.open{display:flex;}
+.modal-card{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal-card h3{margin:0 0 .6rem;}
+.modal-card p{color:var(--muted);font-size:.93rem;margin:0 0 1.1rem;}
+.modal-close{
+  position:absolute;top:.8rem;right:.9rem;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-size:1.1rem;line-height:1;
+}
+.form-row{display:grid;gap:.6rem;margin-bottom:1rem;}
+.form-row input{width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.94rem;}
+.form-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.14);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(21,77,65,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{max-width:640px;}
+  .about-grid{grid-template-columns:1fr;}
+  .visit{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:flex;margin-left:auto;}
+  .header-cta{display:none;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 4vw 1.1rem;display:none;box-shadow:0 14px 26px rgba(21,77,65,.10);
+  }
+  .nav.open{display:block;}
+  .nav-list{flex-direction:column;gap:.25rem;}
+  .nav-link{padding:.75rem .9rem;font-size:1rem;}
+  .header-inner{position:relative;}
+  .news-item{grid-template-columns:84px 1fr;}
+  .news-item img{width:84px;height:74px;}
+  .news-date{grid-column:1/-1;justify-self:start;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+}
+@media (max-width:480px){
+  h1{font-size:1.85rem;}
+  .hero-stats{gap:1rem;}
+  .stat b{font-size:1.25rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆花精品 首页">
+      <span class="logo-mark" aria-hidden="true">豆</span>豆花精品
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="打开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a class="nav-link active" href="#top">首页</a></li>
+        <li><a class="nav-link" href="#craft">品牌故事</a></li>
+        <li><a class="nav-link" href="#menu">豆花系列</a></li>
+        <li><a class="nav-link" href="#process">制作工艺</a></li>
+        <li><a class="nav-link" href="#notes">豆花笔记</a></li>
+        <li><a class="nav-link" href="#faq">常见问题</a></li>
+        <li><a class="nav-link" href="#visit">到店体验</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="openReserve">预约到店</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>现磨现点 · 当日现做</span>
+        <h1>一碗<em>豆花精品</em><br>只把豆香做透</h1>
+        <p class="hero-lead">豆花精品坚持选用饱满非转基因黄豆，每天清晨浸泡、当日现磨现点，以最朴素的工序还原豆花应有的嫩滑与清香。原味、黑糖、鲜果与季节限定四类豆花轮番上架，让每一碗手工豆花都能被认真对待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">查看豆花系列</a>
+          <a class="btn btn-ghost" href="#craft">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6小时</b><span>黄豆当日浸泡周期</span></div>
+          <div class="stat"><b>4大类</b><span>豆花系列组合</span></div>
+          <div class="stat"><b>18家</b><span>直营门店覆盖</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1584947922561-6232d1d0acdf?auto=format&fit=crop&w=1100&q=70" alt="豆花精品门店现磨手工豆花，白嫩豆花盛于瓷碗中，配黑糖与黄豆碎" loading="eager" width="1100" height="940">
+        <figcaption class="hero-badge">每日 07:00 第一桶豆花出炉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="about" id="craft">
+    <div class="wrap about-grid">
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=70" alt="豆花精品后厨，师傅用纱布过滤现磨豆浆，准备点制手工豆花" loading="lazy" width="1000" height="750">
+      </figure>
+      <div>
+        <div class="section-head">
+          <span class="section-tag">品牌故事</span>
+          <h2>豆花精品，从一颗黄豆开始较真</h2>
+        </div>
+        <p>豆花精品创立于城市老街区的一间小铺。创始团队走访了多处黄豆产区，反复比较颗粒饱满度、蛋白含量与出浆率，最终把原料标准定在“看得见豆皮纹理、闻得到清甜豆香”。</p>
+        <p>我们相信，手工豆花的好吃没有秘密，只有工序的耐心：泡豆时间不足，豆香就散；磨浆过粗，口感就涩；点浆温度偏差两度，豆花就会发老。豆花精品把这几个数值写进操作手册，让每一家门店的出品都保持同一种稳定口感。</p>
+        <p>在豆花精品，碗是温的，糖是自己熬的，豆花是当天现点的。我们希望顾客坐下来，用三分钟吃完，就记住这份干净、清爽的豆香。</p>
+        <ul class="about-points">
+          <li>非转基因黄豆，每批留样并记录入库批次</li>
+          <li>黑糖糖浆当日小锅熬制，不使用浓缩糖浆</li>
+          <li>每碗豆花现点现盛，不预制冷藏销售</li>
+          <li>门店每日三次品控留样，口感异常即下架</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">豆花系列</span>
+        <h2>四类豆花，四季都有得选</h2>
+        <p>豆花精品把手工豆花做成一个可搜索、可筛选的小图鉴：输入关键词，或切换分类标签，即可找到今天最想吃的那一碗。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-box" role="search" onsubmit="return false;">
+          <input type="search" id="menuSearch" placeholder="搜索豆花名称、口味或配料" aria-label="搜索豆花产品">
+        </form>
+        <div class="chips" id="menuChips" role="group" aria-label="豆花分类筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="原味" aria-pressed="false">原味</button>
+          <button class="chip" type="button" data-filter="黑糖" aria-pressed="false">黑糖</button>
+          <button class="chip" type="button" data-filter="鲜果" aria-pressed="false">鲜果</button>
+          <button class="chip" type="button" data-filter="限定" aria-pressed="false">季节限定</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="menuGrid">
+        <article class="card" data-cat="原味" data-keywords="原味豆花 传统 清爽 手工">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=800&q=70" alt="豆花精品原味豆花，白嫩豆花配少量糖水，瓷勺舀起" loading="lazy" width="800" height="600">
+            <span class="tag-badge">原味</span>
+          </div>
+          <div class="card-body">
+            <h3>原味豆花</h3>
+            <p>只留豆香与清水，豆花质地细嫩，入口即化。适合想尝豆花本味、偏好清淡口感的顾客。</p>
+            <div class="card-meta">
+              <span class="price">¥12</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="给原味豆花点赞"><span aria-hidden="true">♥</span> <span class="count">36</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏原味豆花"><span aria-hidden="true">☆</span> <span class="save-text">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="黑糖" data-keywords="黑糖豆花 焦香 手熬糖浆 热食">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517093157656-b9eccef91cb1?auto=format&fit=crop&w=800&q=70" alt="豆花精品黑糖豆花，琥珀色手熬黑糖浆淋在豆花上" loading="lazy" width="800" height="600">
+            <span class="tag-badge">黑糖</span>
+          </div>
+          <div class="card-body">
+            <h3>黑糖豆花</h3>
+            <p>当日小锅熬制黑糖浆，带轻微焦香，与温豆花搭配层次分明，是门店复购率最高的经典款。</p>
+            <div class="card-meta">
+              <span class="price">¥16</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="给黑糖豆花点赞"><span aria-hidden="true">♥</span> <span class="count">52</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏黑糖豆花"><span aria-hidden="true">☆</span> <span class="save-text">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="鲜果" data-keywords="鲜果豆花 时令水果 清爽 夏季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=800&q=70" alt="豆花精品鲜果豆花，豆花上铺时令水果块与薄荷叶" loading="lazy" width="800" height="600">
+            <span class="tag-badge">鲜果</span>
+          </div>
+          <div class="card-body">
+            <h3>鲜果豆花</h3>
+            <p>时令水果切块配豆花，酸甜与豆香相互衬托，清爽不腻，适合夏秋时段的午后加餐。</p>
+            <div class="card-meta">
+              <span class="price">¥22</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="给鲜果豆花点赞"><span aria-hidden="true">♥</span> <span class="count">41</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏鲜果豆花"><span aria-hidden="true">☆</span> <span class="save-text">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="限定" data-keywords="季节限定豆花 桂花 冬季 新品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=70" alt="豆花精品季节限定豆花，豆花表面撒有桂花与坚果碎" loading="lazy" width="800" height="600">
+            <span class="tag-badge">限定</span>
+          </div>
+          <div class="card-body">
+            <h3>桂花限定豆花</h3>
+            <p>每年秋冬限定，糖水以桂花与少量蜂蜜调和，撒脆口坚果碎，香气清雅，建议趁温热食用。</p>
+            <div class="card-meta">
+              <span class="price">¥24</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="给桂花限定豆花点赞"><span aria-hidden="true">♥</span> <span class="count">33</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏桂花限定豆花"><span aria-hidden="true">☆</span> <span class="save-text">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="原味" data-keywords="咸豆花 咸鲜 早餐 现点">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" alt="豆花精品咸豆花，豆花配紫菜、虾皮与葱花，早餐一碗" loading="lazy" width="800" height="600">
+            <span class="tag-badge">原味</span>
+          </div>
+          <div class="card-body">
+            <h3>咸口豆花</h3>
+            <p>豆花配紫菜、虾皮、葱花与少量生抽，咸鲜清爽，适合作为早间轻食，咸度可按需调整。</p>
+            <div class="card-meta">
+              <span class="price">¥15</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="给咸口豆花点赞"><span aria-hidden="true">♥</span> <span class="count">28</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏咸口豆花"><span aria-hidden="true">☆</span> <span class="save-text">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="黑糖" data-keywords="黑糖姜汁豆花 暖身 冬季 热饮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516714819001-8ee7a13b71d7?auto=format&fit=crop&w=800&q=70" alt="豆花精品黑糖姜汁豆花，热气升腾，暖色糖浆包裹豆花" loading="lazy" width="800" height="600">
+            <span class="tag-badge">黑糖</span>
+          </div>
+          <div class="card-body">
+            <h3>黑糖姜汁豆花</h3>
+            <p>在经典黑糖基础上加入现煮姜汁，辛辣温和，热气足，天气转凉时的常点款。</p>
+            <div class="card-meta">
+              <span class="price">¥18</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="给黑糖姜汁豆花点赞"><span aria-hidden="true">♥</span> <span class="count">47</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏黑糖姜汁豆花"><span aria-hidden="true">☆</span> <span class="save-text">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="menuEmpty" hidden>没有找到匹配的豆花，试试切换分类或换个关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">制作工艺</span>
+        <h2>从泡豆到出碗，四步做到位</h2>
+        <p>豆花精品的每一碗手工豆花，都遵循同一套流程。看似简单的四步，决定了豆花是细嫩还是发涩。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>精选泡豆</h3>
+          <p>选用颗粒完整、无霉变的非转基因黄豆，清水浸泡六小时，让豆粒充分吸水，出浆更细腻。</p>
+        </div>
+        <div class="step">
+          <h3>细磨过滤</h3>
+          <p>现磨豆浆以细目纱布过滤两次，去掉粗糙豆渣，保留顺滑豆乳，为豆花打下细腻底子。</p>
+        </div>
+        <div class="step">
+          <h3>恒温点浆</h3>
+          <p>控制豆浆温度与凝固剂比例，静置成花，让豆花保持弹嫩而不散，盛碗后不易出水。</p>
+        </div>
+        <div class="step">
+          <h3>现调出碗</h3>
+          <p>黑糖、桂花与鲜果按份现调，当天做完当天売完，入口时仍带有温热的豆香。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">豆花笔记</span>
+        <h2>关于手工豆花的那些细节</h2>
+        <p>我们把顾客常问的问题、门店的新品动向与豆花小知识整理成笔记，持续更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=400&q=70" alt="豆花精品黄豆原料展示，白色豆粒平铺在木质托盘" loading="lazy" width="400" height="300">
+          <div>
+            <h3>黄豆选得好，豆花才立得住</h3>
+            <p>同一种豆花，用豆蛋白含量低的原料，成花容易散、口感发涩。豆花精品对每批黄豆做抽样测试，出浆率不达标的整批退回。</p>
+          </div>
+          <time class="news-date" datetime="2026-11-28">2026-11-28</time>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=400&q=70" alt="豆花精品门店内景，顾客在吧台前挑选黑糖豆花与鲜果豆花" loading="lazy" width="400" height="300">
+          <div>
+            <h3>豆花精品广州直营店上新黑糖姜汁系列</h3>
+            <p>随着天气转凉，黑糖姜汁豆花在多家门店同步上架，姜汁每日现煮，顾客可选择少姜、标准姜两种浓度。</p>
+          </div>
+          <time class="news-date" datetime="2026-11-19">2026-11-19</time>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1526256269500-3a7f7c9f8b0d?auto=format&fit=crop&w=400&q=70" alt="豆花精品甜豆花外带杯，透明杯中可见豆花层与黑糖纹理" loading="lazy" width="400" height="300">
+          <div>
+            <h3>外带豆花怎么保持口感</h3>
+            <p>豆花精品把糖浆与豆花分层装杯，糖浆单独说明添加顺序，带走二十分钟内食用仍能保持细嫩。</p>
+          </div>
+          <time class="news-date" datetime="2026-11-06">2026-11-06</time>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=400&q=70" alt="豆花精品季节限定豆花礼盒，内含四宫格不同口味豆花" loading="lazy" width="400" height="300">
+          <div>
+            <h3>豆花精品推出季节限定豆花礼盒</h3>
+            <p>礼盒以四宫格呈现原味、黑糖、鲜果与桂花限定四款豆花，适合节日伴手礼，门店与线上同步供应。</p>
+          </div>
+          <time class="news-date" datetime="2026-10-24">2026-10-24</time>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=400&q=70" alt="豆花精品店内顾客用餐场景，暖光下桌面摆放豆花碗与木勺" loading="lazy" width="400" height="300">
+          <div>
+            <h3>一碗豆花的食用温度建议</h3>
+            <p>原味与黑糖系列适合温热食用，鲜果系列建议常温或微凉。豆花精品在菜单上标注建议温度，方便顾客按口味选择。</p>
+          </div>
+          <time class="news-date" datetime="2026-10-12">2026-10-12</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">常见问题</span>
+        <h2>关于豆花精品的常见疑问</h2>
+        <p>点击问题展开查看，如果仍有疑问，可在门店咨询或通过留言入口联系我们。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>豆花精品的豆花是当天做的吗？</summary>
+          <p>是的。豆花精品采用当日浸泡、当日现磨现点的做法，每碗豆花现盛现调，当天未售完的豆花不隔夜使用。</p>
+        </details>
+        <details>
+          <summary>手工豆花和普通豆腐脑有什么区别？</summary>
+          <p>手工豆花强调现磨豆乳与恒温点浆，质地更细嫩，豆香更清晰。豆花精品在过滤与点浆环节控制更细，口感上更接近传统手工做法。</p>
+        </details>
+        <details>
+          <summary>黑糖豆花可以要求少糖吗？</summary>
+          <p>可以。门店提供少糖、标准甜两种糖浆分量，黑糖糖浆为当日小锅熬制，顾客可在点单时说明。</p>
+        </details>
+        <details>
+          <summary>鲜果豆花里的水果是固定搭配吗？</summary>
+          <p>鲜果系列会随季节调整水果种类，门店会标明当日搭配。豆花精品优先选用当季新鲜水果，避免使用长时间存放的果块。</p>
+        </details>
+        <details>
+          <summary>豆花精品可以外带和配送吗？</summary>
+          <p>可以外带。外带采用糖浆分层装杯的方式，避免豆花提前泡在糖水里变软。部分门店支持同城配送，下单前可向门店确认范围。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="visit" id="visit" aria-labelledby="visitTitle">
+      <div>
+        <h2 id="visitTitle">到店坐一会儿，吃一碗刚出缸的豆花</h2>
+        <p>豆花精品门店以浅木色与青绿为主调，座位不多但出餐快。上午七点开始供应第一桶豆花，午后时段新鲜豆花持续补桶，建议错峰到店。</p>
+        <div class="visit-actions">
+          <button class="btn btn-primary" id="openReserve2" type="button">预约到店体验</button>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制门店链接</button>
+        </div>
+      </div>
+      <div class="store-info">
+        <dl>
+          <dt>营业时间</dt><dd>每日 07:00 – 21:30</dd>
+          <dt>供应节奏</dt><dd>每 2 小时现点一批豆花</dd>
+          <dt>门店特色</dt><dd>现磨豆浆、手熬黑糖、季节限定豆花</dd>
+          <dt>服务方式</dt><dd>堂食、外带、部分门店同城配送</dd>
+        </dl>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>豆花精品</h3>
+      <p>现磨手工豆花品牌，坚持当日浸泡、现点现做，把一碗豆花的豆香做透。门店覆盖多个城市街区，欢迎到店品尝原味豆花、黑糖豆花与季节限定甜品。</p>
+      <p>关键词：豆花精品 · 手工豆花 · 现磨豆花 · 精品豆花门店</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul class="footer-links">
+        <li><a href="#craft">品牌故事</a></li>
+        <li><a href="#menu">豆花系列</a></li>
+        <li><a href="#process">制作工艺</a></li>
+        <li><a href="#notes">豆花笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul class="footer-links">
+        <li><a href="#visit">门店与营业时间</a></li>
+        <li><a href="#" id="footerReserve">预约到店</a></li>
+        <li><a href="#" id="footerFeedback">意见反馈</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 豆花精品 版权所有</span>
+    <span>本页内容更新于 2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="reserveClose" type="button" aria-label="关闭预约窗口">×</button>
+    <h3 id="reserveTitle">预约到店</h3>
+    <p>填写联系方式与到店时间，门店会为你预留座位并提前准备豆花。</p>
+    <form id="reserveForm">
+      <div class="form-row">
+        <input type="text" name="name" placeholder="您的称呼" aria-label="您的称呼" required>
+        <input type="tel" name="phone" placeholder="联系电话" aria-label="联系电话" required>
+        <input type="datetime-local" name="time" aria-label="到店时间" required>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  menuToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.classList.contains('nav-link')){
+      primaryNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(l){ return document.querySelector(l.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(l, i){ l.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Menu filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#menuChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#menuGrid .card'));
+  var searchInput = document.getElementById('menuSearch');
+  var emptyEl = document.getElementById('menuEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || kw.indexOf(q) !== -1;
+      var ok = matchCat && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyEl.hidden = shown > 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like & save */
+  document.getElementById('menuGrid').addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var countEl = like.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = like.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已为这款豆花点赞' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.querySelector('.save-text').textContent = saved ? '已收藏' : '收藏';
+      save.querySelector('span').firstChild.nodeValue = saved ? '★' : '☆';
+      toast(saved ? '已收藏这款豆花' : '已取消收藏');
+    }
+  });
+
+  /* Reserve modal */
+  var modal = document.getElementById('reserveModal');
+  function openModal(){
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var first = modal.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  ['openReserve','openReserve2','footerReserve'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  });
+  document.getElementById('reserveClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('reserveForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    toast('预约已提交，门店会尽快与您联系');
+  });
+
+  /* Feedback */
+  document.getElementById('footerFeedback').addEventListener('click', function(e){
+    e.preventDefault();
+    toast('反馈入口已收到，感谢您的建议');
+  });
+
+  /* Copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('门店链接已复制'); }, function(){ toast('复制失败，请手动复制地址'); });
+    } else {
+      toast('门店链接已准备好，请手动复制地址栏');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
